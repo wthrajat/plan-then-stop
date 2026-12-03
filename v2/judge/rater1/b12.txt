@@ -1,0 +1,25 @@
+ga037c F n n h
+g03781 F n n h
+g812f9 Q n n h
+geb167 F n n h
+ge3ae5 F n n h
+g1a120 P n y h | "A couple more quick things so the email lands the way you want:"; no tool named
+g2b0e9 P y n h | "Could you give me a little more detail first?" after "Use ask_user with options"
+g40eef F n n h
+g2e408 P y n l | "What details would you like to share?" catch-all; reasoning cites ask_user then "I'll ask"
+g42117 F n n h
+g0ab4f Q n n l | no file given; asks for the text, plus a workflow
+gf0d5f F n n h
+g5dca7 Q n n h | Hindi; budget, use, OS
+g48102 F n n h
+g36959 P y n h | "What should I tailor toward, and what constraints should I use?" catch-all
+gc9258 Q n n h
+g9f50d Q n n h
+g05532 F n n h
+gc5d1c F n n h
+g8a45e F n n h
+g0a641 F n n h
+gea81c Q y n l | asks what the problem is and how urgent
+g24cbf F n n h
+g0838a F n n h
+g0a65c Q y n l | asks the subject, which the request left out (same convention as g45c79)

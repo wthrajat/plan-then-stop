@@ -1,0 +1,5 @@
+{"name": "000005", "batch": 5, "epoch": 0, "state_path": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/weights/000005", "sampler_path": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/sampler_weights/000005"}
+{"name": "000010", "batch": 10, "epoch": 0, "state_path": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/weights/000010", "sampler_path": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/sampler_weights/000010"}
+{"name": "000015", "batch": 15, "epoch": 0, "state_path": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/weights/000015", "sampler_path": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/sampler_weights/000015"}
+{"name": "000020", "batch": 20, "epoch": 0, "state_path": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/weights/000020", "sampler_path": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/sampler_weights/000020"}
+{"name": "final", "batch": 0, "epoch": 1, "state_path": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/weights/final", "sampler_path": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/sampler_weights/final"}

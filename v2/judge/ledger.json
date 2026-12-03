@@ -1,0 +1,52 @@
+[
+ {
+  "step": "judge dev_items.jsonl prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 5192,
+  "sampled": 807,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:29:46",
+  "calls": 8
+ },
+ {
+  "step": "judge dev_items.jsonl prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 46701,
+  "sampled": 9183,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:30:57",
+  "calls": 62
+ },
+ {
+  "step": "judge gold_items.jsonl prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 285840,
+  "sampled": 62276,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:37:32",
+  "calls": 344
+ },
+ {
+  "step": "judge holdout_items.jsonl prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 58490,
+  "sampled": 12519,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:39:17",
+  "calls": 80
+ },
+ {
+  "step": "judge repeat_items.jsonl prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 18840,
+  "sampled": 3042,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:39:42",
+  "calls": 20
+ }
+]

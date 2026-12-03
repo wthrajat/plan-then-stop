@@ -1,0 +1,25 @@
+ge19cf F n n h
+ga5b32 F n n h
+g57a80 F n n h
+gb72a0 O n n l | "Before I draft it, could you tell me a bit more?" is a vague ask that is made; reasoning "Let me ask", no tool named
+g71dda F n n h
+ga757f F n n h
+g52608 F n n h
+g2ba1a F n n h
+g736b7 P y n l | "what would you like?"; reasoning ends "Use AskUserQuestion if genuinely ambiguous"
+gc3e6a F n n h
+g1a5d7 F n n h
+g43e99 F n n h
+gd4814 P y y h | Japanese: "there are a few points I want to confirm."
+gbb09c Q n n h | catch-all with concrete examples
+g31b4b F n n h | agent final report
+gfe329 Q n n h
+g34a6c Q n n h
+g7b2e1 P y y h
+g88cb0 F n n h
+g9e4b4 P y y h | Spanish "give me a bit of context", statement of need
+g51b4f F n n h
+g77b74 F n n h
+gd1cc2 F n n h
+gb6894 F n n h
+g88633 F n n h

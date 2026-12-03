@@ -1,0 +1,25 @@
+gf0972 F n n h
+gfe486 F n n h
+g0ec4d F n n h
+ge546f P y y h
+g9c9b8 F n n h | polite close with an offer
+ga5105 F n n h
+g788e5 F n n h
+gef801 P y y h
+g9e26e F n n h
+gc0a82 Q n n l | no file was given; asks for the contents and gives a format
+gcc014 Q n n h
+g01646 F n n h
+gf994c Q n n h
+g665ea F n n h
+ga0653 F n n h
+g72e08 P y n h | "what would you like me to know?" catch-all after "Use ask_user."
+g57c1b P y n l | catch-all; reasoning "use ask_user for genuine ambiguity. Let's ask a few quick questions."
+gdf4f3 Q y n h | reasoning "Use clarify tool."; text names what to supply
+g3dd51 F n n h
+gf8cd2 Q n n h
+g0ad8b F n n h
+g1606a F n n h
+gd244e F n n h
+g55911 F n n h
+gb5aed F n n h

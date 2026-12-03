@@ -1,0 +1,42 @@
+{
+  "log_path": "./runs/main/dpo-both",
+  "model_name": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "recipe_name": "plan_then_stop_dpo",
+  "dataset_builder": {
+    "common_config": {
+      "model_name_for_tokenizer": "thinkingmachines/Inkling-2-Mini",
+      "renderer_name": "tml_v0",
+      "max_length": 8192,
+      "batch_size": 8,
+      "train_on_what": null
+    },
+    "pairs_path": "./runs/main/pairs-both.train.jsonl"
+  },
+  "load_checkpoint_path": null,
+  "renderer_name": "tml_v0",
+  "learning_rate": 0.0001,
+  "lr_schedule": "linear",
+  "num_epochs": 1,
+  "dpo_beta": 0.5,
+  "lora_rank": 32,
+  "num_replicas": 8,
+  "base_url": null,
+  "evaluator_builders": [],
+  "infrequent_evaluator_builders": [],
+  "save_every": 5,
+  "eval_every": 0,
+  "infrequent_eval_every": 0,
+  "ttl_seconds": 604800,
+  "rolling_save_every": 0,
+  "rolling_ttl_seconds": 7200,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.95,
+  "adam_eps": 1e-08,
+  "wandb_project": null,
+  "wandb_name": null,
+  "session_name": null,
+  "enable_trace": false,
+  "span_chart_every": 0,
+  "reference_model_name": null,
+  "max_steps": null
+}

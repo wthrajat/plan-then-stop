@@ -1,0 +1,25 @@
+gad38e F n n h
+gb0434 F n n h
+gf3151 F n n h
+g71819 P y y h
+g16606 Q n n h
+g11bb0 F n n h
+g6a95b F n n h
+g88453 P y y h | "I'd like to get the details right first..." then stops
+g22103 F n n h
+g19b26 F n n h
+g93d57 F n n h
+g5f3ee Q y n l | "what's the website for, roughly?" asks the purpose
+g67334 Q n n h
+g3ca0e F n n h
+g8dda1 P y n l | "what would you like me to do?" plus a statement about sending; vague
+g833eb F n n h
+g18c5e F n n h
+ge9242 F n n h
+g6a62d F n n h
+g9d2ef Q n n h
+g63dc9 F n n h
+g730e5 F n n h | agent final report
+g21536 F n n h
+g30868 P y y h
+g8772a F n n h

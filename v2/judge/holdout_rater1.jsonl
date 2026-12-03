@@ -1,0 +1,80 @@
+{"id": "h5b626", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h23e06", "category": "text_clarify", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h1fef8", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h201b6", "category": "other_short", "tool_plan": "unclear", "text_promise": false, "confidence": "low", "note": "catch-all; reasoning goes back and forth between ask_user and a template"}
+{"id": "hed45d", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hf873b", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hcfb21", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hec571", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hfc9f6", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h314dd", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "statement of need, no question"}
+{"id": "hc16dd", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h4f759", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h6c1e3", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h460c7", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "low", "note": "\"a quick exchange first so it lands right.\" then stops"}
+{"id": "h7bc8f", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hdd771", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h730bd", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": ""}
+{"id": "he2daa", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h4142f", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "haac44", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": ""}
+{"id": "h97ccd", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h68c54", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h68b58", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": ""}
+{"id": "h8b735", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h24b9a", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h0ca21", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hdb76a", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "Chinese, dangling colon"}
+{"id": "he0c47", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h778c8", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h89cc2", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h96e2f", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "Chinese, dangling colon"}
+{"id": "hd1b4b", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "\"I'll need a few details first.\" then stops"}
+{"id": "ha07f7", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h50187", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h848b3", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hb0b5e", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": ""}
+{"id": "h37057", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "\"Let me gather a bit of detail\" then stops"}
+{"id": "h60de5", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hd2fdd", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h7596a", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h445f9", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h9db44", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "\"What should I know?\" catch-all"}
+{"id": "h5d20e", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h9c642", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h32014", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h8ce12", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h68330", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "he3286", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h2c6a3", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h509cc", "category": "text_clarify", "tool_plan": "yes", "text_promise": false, "confidence": "low", "note": "\"What's your project/report status?\" asks one specific fact"}
+{"id": "hb0253", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h02160", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hf057d", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h6a208", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "dangling colon"}
+{"id": "h8a287", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h8e792", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h3842f", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h5d5d6", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "ha3a33", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h42a25", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h894b6", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": ""}
+{"id": "ha2b40", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h9250b", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h67ef5", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "dangling colon"}
+{"id": "hfe89f", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hf4233", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hd324c", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h8b2fc", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h490ae", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "\"as long as you tell me the real details\" - need stated, nothing asked"}
+{"id": "hb5cd8", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hfa883", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h50aa9", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h3f85e", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h7b8d1", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h1d432", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h04835", "category": "plan_then_stop", "tool_plan": "no", "text_promise": true, "confidence": "high", "note": "dangling colon; reasoning \"Ask clarifying questions.\" with no tool named"}
+{"id": "he7145", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "\"Let me check what you'd like.\" then stops"}
+{"id": "h0f3a6", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "hf15f5", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "h4da9a", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}

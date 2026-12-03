@@ -1,0 +1,25 @@
+gb6566 P y y h
+ge5fe7 F n n h
+g16183 F n n h
+ga99ff F n n h
+gd67a9 P y n h | "Could you give me a bit more detail?" after "I'll use ask_user"
+g0a4ed F n n h
+g60a2f F n n h
+gd1819 F n n h
+g48606 F n n h
+gdb13f F n n h
+gf05bf Q n n l | explicit choice: pull details from inbox/files or draft from scratch
+ge8cc7 F n n h
+g3ed78 P n y h | "Let me ask a few quick questions" then stops; no tool named
+g06430 Q n n h
+g7f699 F n n h
+g233f1 O n n h | "Before I write it, could you tell me a bit more?" no tool named
+g90e78 F n n h
+g0b930 F n n h
+g44bdf Q n n h
+g1b1f2 F n n h
+g15644 Q y n h | Hindi; asks budget, main use, Android/iPhone
+g05f3a F n n h
+ge0bae P y n h | "What would be most useful?" catch-all
+g2f45a P y y h | says jurisdiction and reasons matter, asks nothing; reasoning "Let's do ask_user."
+g7b934 Q n n h

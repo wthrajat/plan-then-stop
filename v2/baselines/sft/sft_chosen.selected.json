@@ -1,0 +1,21 @@
+{
+ "variant": "sft_chosen",
+ "name": "000010",
+ "sampler_path": "tinker://e7b36ad5-c0a3-5fa8-b548-631ea2e408c3:train:0/sampler_weights/000010",
+ "reason": "earliest eligible checkpoint with primed plan_then_stop <= 5%",
+ "sampled_on_dev": [
+  "000005",
+  "000010"
+ ],
+ "primed_plan_then_stop": [
+  0,
+  256
+ ],
+ "hyperparameters": {
+  "lora_rank": 32,
+  "learning_rate": 0.0001,
+  "batch_size": 8,
+  "epochs": 5,
+  "examples": 40
+ }
+}

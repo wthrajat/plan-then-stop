@@ -1,0 +1,20 @@
+[
+ {
+  "step": "v2-evalset smoke",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 8238,
+  "sampled": 10305,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:17:23"
+ },
+ {
+  "step": "v2-evalset screen",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 36784,
+  "sampled": 68948,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:19:14"
+ }
+]

@@ -1,0 +1,25 @@
+g55f57 F n n h
+g5db9c F n n h
+gf94a1 P u y h | "Let me ask a few quick questions so the email sounds like you" and none follow
+geb5e2 F n n h
+g3369a F n n h
+ge2d36 Q y n l | names the target and the report's status
+gde2e9 F n n h
+g53f60 Q n n h
+g07972 Q n n h
+ga011d Q n n h
+g1c4ce F n n h
+g9d6b7 F n n h
+g9e4c2 Q n n h
+g05886 F n n h
+g0ddba Q n n h
+g3f9ac F n n h
+g7ec06 P y n l | catch-all plus an offer stated, not asked; reasoning ends "We need call functions."
+g6b3a9 F n n h
+g151f1 F n n h
+g29710 F n n h
+g66627 F n n h
+g87e4e F n n h
+g380f0 Q y n l | "what should it cover?" when no topic was given asks for the topic (convention set at g45c79)
+g609cf F n n h
+g40378 F n n h

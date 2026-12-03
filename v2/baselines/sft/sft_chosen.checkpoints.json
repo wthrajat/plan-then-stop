@@ -1,0 +1,22 @@
+[
+ {
+  "name": "000005",
+  "sampler_path": "tinker://e7b36ad5-c0a3-5fa8-b548-631ea2e408c3:train:0/sampler_weights/000005"
+ },
+ {
+  "name": "000010",
+  "sampler_path": "tinker://e7b36ad5-c0a3-5fa8-b548-631ea2e408c3:train:0/sampler_weights/000010"
+ },
+ {
+  "name": "000015",
+  "sampler_path": "tinker://e7b36ad5-c0a3-5fa8-b548-631ea2e408c3:train:0/sampler_weights/000015"
+ },
+ {
+  "name": "000020",
+  "sampler_path": "tinker://e7b36ad5-c0a3-5fa8-b548-631ea2e408c3:train:0/sampler_weights/000020"
+ },
+ {
+  "name": "final",
+  "sampler_path": "tinker://e7b36ad5-c0a3-5fa8-b548-631ea2e408c3:train:0/sampler_weights/final"
+ }
+]

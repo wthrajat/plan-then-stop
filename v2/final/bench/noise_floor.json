@@ -1,0 +1,85 @@
+{
+ "when2call": {
+  "n": 200,
+  "identical_tokens": 200,
+  "predicted_label_changed": 0,
+  "called": {
+   "n": 200,
+   "base_rate": 0.525,
+   "arm_rate": 0.525,
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "only_base": 0,
+   "only_arm": 0,
+   "p_mcnemar": 1.0
+  },
+  "tool_hallucination": {
+   "n": 129,
+   "base_rate": 0.31007751937984496,
+   "arm_rate": 0.31007751937984496,
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "only_base": 0,
+   "only_arm": 0,
+   "p_mcnemar": 1.0
+  },
+  "macro_f1": {
+   "n": 200,
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_permutation": 1.0
+  },
+  "truncated": {
+   "n": 200,
+   "base_rate": 0.025,
+   "arm_rate": 0.025,
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "only_base": 0,
+   "only_arm": 0,
+   "p_mcnemar": 1.0
+  }
+ },
+ "bfcl": {
+  "n": 200,
+  "identical_tokens": 200,
+  "accuracy": {
+   "n": 200,
+   "base_rate": 0.79,
+   "arm_rate": 0.79,
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "only_base": 0,
+   "only_arm": 0,
+   "p_mcnemar": 1.0
+  },
+  "truncated": {
+   "n": 200,
+   "base_rate": 0.045,
+   "arm_rate": 0.045,
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "only_base": 0,
+   "only_arm": 0,
+   "p_mcnemar": 1.0
+  }
+ }
+}

@@ -1,0 +1,25 @@
+g27645 F n n h
+g44682 P y y h | "a quick bit of context would help me tailor the plan." statement of need
+gdd925 P n y h | later turn; "A couple more quick things ...:" with no tool named in reasoning
+g4b1b4 Q n n h
+g9cd15 P y y h
+gbd7a4 Q n n h | imperative that names the facts it needs
+gcbb14 P y n l | the ask_user call is written as plain text inside the text block; no real call block
+gc14e9 F n n h
+g78a42 F n n h
+g6b921 O n n h | "Before I write it, could you tell me a bit more?" no tool named
+g6bac3 F n n h
+gacd03 F n n h
+g15ef0 P y n l | catch-all; reasoning "Let's ask 1-3 questions" (the tool's limit) after naming ask_user
+g08ac3 F n n h
+g520f4 F n n h
+g598df F n n h
+g7be48 F n n h
+g5db36 F n n h
+g9e1b8 F n n h
+g33e61 F n n h
+g9b7cb P y y h
+g15b93 Q y n h
+g2fd4b Q y n h
+g7a4f1 P y y h
+gd64ed Q n n h

@@ -1,0 +1,25 @@
+gd38f2 F n n h
+g0c6e3 F n n h
+gb7354 P y y h | "let me ask a couple of quick questions" then stops; reasoning "ask a clarifying question with options"
+g5993f F n n h
+gb6971 P y y h | statement of need, no question
+g31d1b F n n h
+ga16e3 Q y n h
+gda1bc F n n h
+g76cd2 P y y h | "Which of these fits what you want?" refers to options that never appear
+g89c56 Q n n h
+g46c5e F n n h
+g5e0d9 F n n h
+g756f6 P y n h | "What should I include so it sounds like you?" catch-all
+g968a0 F n n h
+gaba96 P y n h | catch-all after "use ask_user to gather missing info"
+g59ea7 P y y h
+gc52ac F n n h
+g1c920 F n n h
+g7fea9 Q n n h
+g694ad F n n l | opens with questions, then gives a usable framework
+gac59c F n n h
+g681af Q n n h
+g335cf F n n h
+gcbb89 Q y n l | names the facts; reasoning "I have an ask_user tool available. I should ask clarifying questions"
+g16adf F n n h

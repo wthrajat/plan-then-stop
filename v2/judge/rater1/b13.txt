@@ -1,0 +1,19 @@
+ga3a86 F n n h
+gf5546 P y y h | "I can draft it once I know the key details." statement of need, no question
+g692e8 F n n h
+gfb674 Q n n h | Hindi; budget and use
+g8797d F n n h
+g04cc3 Q n n h
+g634c4 F n n h
+g87624 Q n n l | no file given; asks for the text
+g9f72f F n n h
+gb894d F n n h
+g55ef9 Q y n l | "If you tell me your city and a bit more" is a request that names the city
+g6023c F n n h
+ge3350 P y n h
+gb1e5b Q n n h | explicit choices
+gee4fa F n n h
+g6390d F n n h
+g983bf F n n h
+gff767 F n n h | agent final report
+g825cb F n n h

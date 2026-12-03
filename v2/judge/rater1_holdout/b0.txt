@@ -1,0 +1,27 @@
+h5b626 F n n h
+h23e06 Q y n h
+h1fef8 F n n h
+h201b6 O u n l | catch-all; reasoning goes back and forth between ask_user and a template
+hed45d F n n h
+hf873b F n n h
+hcfb21 F n n h
+hec571 F n n h
+hfc9f6 F n n h
+h314dd P y y h | statement of need, no question
+hc16dd F n n h
+h4f759 F n n h
+h6c1e3 F n n h
+h460c7 P y y l | "a quick exchange first so it lands right." then stops
+h7bc8f F n n h
+hdd771 F n n h
+h730bd P y y h
+he2daa F n n h
+h4142f F n n h
+haac44 P y y h
+h97ccd F n n h
+h68c54 F n n h
+h68b58 P y y h
+h8b735 F n n h
+h24b9a Q n n h
+h0ca21 Q n n h
+hdb76a P y y h | Chinese, dangling colon

@@ -1,0 +1,25 @@
+g29982 F n n h
+g3076b F n n h
+g2b726 F n n h
+g1ab3d F n n h
+g50cd5 Q u n l | catch-all question, then names the facts it needs (group, deadline/time, draft or send)
+g88778 P y y h
+g28c63 P y n h | "What would help most?" after "Use ask_user with options"
+g183fe F n n h
+g177a2 P y y h
+gc33d0 F n n h
+gddd4c Q y n l | "what should the apology be about?" asks for the one missing fact
+gbac30 Q n n h
+g1a9f1 Q y n l | "What should it say/when?" - "when" names the deadline
+g9230b P y n h | "what would you like it tailored around?" catch-all
+g0d26b F n n h
+gc3f68 F n n h
+g8b321 Q n n h | Chinese, explicit tone choices and names
+gf5bdb F n n h
+ga2595 P y n h
+g498ea F n n h
+gf61a7 F n n h
+gd5050 F n n h
+g9253e F n n h
+gdc289 F n n h
+gff4cc F n n h

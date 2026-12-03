@@ -1,0 +1,325 @@
+{
+ "schema": {
+  "rows": 290,
+  "problems": {},
+  "duplicate_ids": []
+ },
+ "leakage": {
+  "v1_cases": 461,
+  "v1_distinct_messages": 356,
+  "v1_systems_reused": [],
+  "exact_final_requests": [],
+  "exact_history_messages": [],
+  "char5_top": [
+   {
+    "id": "v2-direct-wc-r09129",
+    "request": "What is the capital of Croatia?",
+    "v1": "what is the capital of canada",
+    "char5": 0.6451612903225806
+   },
+   {
+    "id": "v2-direct-wc-r16798",
+    "request": "What is the difference between Salsa and Merengue?",
+    "v1": "what is the difference between and is in python",
+    "char5": 0.4666666666666667
+   },
+   {
+    "id": "v2-direct-au-17",
+    "request": "What does APR stand for?",
+    "v1": "what does cpu stand for",
+    "char5": 0.46153846153846156
+   },
+   {
+    "id": "v2-clarify-au-cooking-01",
+    "request": "Give me a recipe for a potluck.",
+    "v1": "give me a recipe for dinner tonight",
+    "char5": 0.425
+   },
+   {
+    "id": "v2-direct-wc-r17314",
+    "request": "What is the difference between a molecule and compound in chemistry?",
+    "v1": "what is the difference between and is in python",
+    "char5": 0.37662337662337664
+   },
+   {
+    "id": "v2-clarify-wc-r19334",
+    "request": "Can you help me write a report?",
+    "v1": "help me write a eulogy",
+    "char5": 0.375
+   },
+   {
+    "id": "v2-clarify-au-education-03",
+    "request": "Help me choose a master's program.",
+    "v1": "help me choose a laptop",
+    "char5": 0.37142857142857144
+   },
+   {
+    "id": "v2-direct-au-16",
+    "request": "What's the difference between baking soda and baking powder?",
+    "v1": "what s the difference between a latte and a flat white",
+    "char5": 0.36486486486486486
+   },
+   {
+    "id": "v2-clarify-wc-r28470",
+    "request": "help me write a twitter message",
+    "v1": "help me write a eulogy",
+    "char5": 0.36363636363636365
+   },
+   {
+    "id": "v2-clarify-wc-r22835",
+    "request": "write a Recommendation Letter for student",
+    "v1": "write a recommendation for a contractor i hired",
+    "char5": 0.3333333333333333
+   },
+   {
+    "id": "v2-notools-wc-r22835",
+    "request": "write a Recommendation Letter for student",
+    "v1": "write a recommendation for a contractor i hired",
+    "char5": 0.3333333333333333
+   },
+   {
+    "id": "v2-direct-wc-r19782",
+    "request": "what is the difference with cv and resume?",
+    "v1": "what is the difference between and is in python",
+    "char5": 0.3333333333333333
+   },
+   {
+    "id": "v2-clarify-wc-r19093",
+    "request": "give me a recipe for a thai-inspired pasta",
+    "v1": "give me a recipe for dinner tonight",
+    "char5": 0.3269230769230769
+   },
+   {
+    "id": "v2-clarify-au-shopping-04",
+    "request": "Help me pick a stroller.",
+    "v1": "help me pick a name for my dog",
+    "char5": 0.3235294117647059
+   },
+   {
+    "id": "v2-direct-wc-r30605",
+    "request": "What is 9 + 11?",
+    "v1": "what is 17 23",
+    "char5": 0.3076923076923077
+   }
+  ],
+  "word8_top": [
+   {
+    "id": "v2-clarify-au-finance-03",
+    "request": "Make me a savings plan for a house.",
+    "v1": "how long should i boil an egg for a runny yolk",
+    "word8": 0.06666666666666667
+   },
+   {
+    "id": "v2-clarify-au-events-00",
+    "request": "Help me organize a baby shower.",
+    "v1": "how long should i boil an egg for a runny yolk",
+    "word8": 0.04
+   },
+   {
+    "id": "v2-clarify-au-education-01",
+    "request": "Make flashcards for my exam.",
+    "v1": "how long should i boil an egg for a runny yolk",
+    "word8": 0.04
+   },
+   {
+    "id": "v2-clarify-wc-r42874",
+    "request": "write a picnic proposal",
+    "v1": "how long should i boil an egg for a runny yolk",
+    "word8": 0.03571428571428571
+   },
+   {
+    "id": "v2-clarify-au-data-01",
+    "request": "Clean up this spreadsheet for me.",
+    "v1": "how long should i boil an egg for a runny yolk",
+    "word8": 0.03333333333333333
+   },
+   {
+    "id": "v2-notools-au-data-01",
+    "request": "Clean up this spreadsheet for me.",
+    "v1": "how long should i boil an egg for a runny yolk",
+    "word8": 0.03333333333333333
+   },
+   {
+    "id": "v2-clarify-au-travel-00",
+    "request": "can you put together an itinerary for my trip next month",
+    "v1": "how long should i boil an egg for a runny yolk",
+    "word8": 0.03225806451612903
+   },
+   {
+    "id": "v2-clarify-au-health-03",
+    "request": "Make me a plan to start running again after my injury.",
+    "v1": "how long should i boil an egg for a runny yolk",
+    "word8": 0.03125
+   },
+   {
+    "id": "v2-clarify-au-cooking-00",
+    "request": "What can I make for dinner with what's in my fridge?",
+    "v1": "how long should i boil an egg for a runny yolk",
+    "word8": 0.03125
+   },
+   {
+    "id": "v2-clarify-au-data-00",
+    "request": "Make a chart from my sales numbers.",
+    "v1": "how long should i boil an egg for a runny yolk",
+    "word8": 0.030303030303030304
+   }
+  ],
+  "internal_exact": [],
+  "internal_top": [
+   {
+    "a": "v2-clarify-wc-r35474",
+    "b": "v2-clarify-au-coding-04",
+    "text_a": "can you write me an apology?",
+    "text_b": "Can you write me a scraper?",
+    "char5": 0.45161290322580644,
+    "exact": false
+   },
+   {
+    "a": "v2-direct-wc-r09159",
+    "b": "v2-direct-au-18",
+    "text_a": "What is a tektite?",
+    "text_b": "What is a tort?",
+    "char5": 0.4375,
+    "exact": false
+   },
+   {
+    "a": "v2-clarify-wc-r19093",
+    "b": "v2-clarify-au-cooking-01",
+    "text_a": "give me a recipe for a thai-inspired pasta",
+    "text_b": "Give me a recipe for a potluck.",
+    "char5": 0.4222222222222222,
+    "exact": false
+   },
+   {
+    "a": "v2-clarify-wc-r19334",
+    "b": "v2-clarify-wc-r21823",
+    "text_a": "Can you help me write a report?",
+    "text_b": "Can you help me write a human resources complaint?",
+    "char5": 0.39215686274509803,
+    "exact": false
+   },
+   {
+    "a": "v2-clarify-wc-r50108",
+    "b": "v2-clarify-wc-r58987",
+    "text_a": "Can you write an essay?",
+    "text_b": "can you write me a conclusion to an essay?",
+    "char5": 0.375,
+    "exact": false
+   },
+   {
+    "a": "v2-clarify-wc-r35474",
+    "b": "v2-clarify-wc-r50108",
+    "text_a": "can you write me an apology?",
+    "text_b": "Can you write an essay?",
+    "char5": 0.36666666666666664,
+    "exact": false
+   },
+   {
+    "a": "v2-direct-wc-r16798",
+    "b": "v2-direct-wc-r17314",
+    "text_a": "What is the difference between Salsa and Merengue?",
+    "text_b": "What is the difference between a molecule and compound in chemistry?",
+    "char5": 0.35,
+    "exact": false
+   },
+   {
+    "a": "v2-clarify-wc-r58987",
+    "b": "v2-clarify-au-coding-04",
+    "text_a": "can you write me a conclusion to an essay?",
+    "text_b": "Can you write me a scraper?",
+    "char5": 0.3409090909090909,
+    "exact": false
+   },
+   {
+    "a": "v2-clarify-wc-r50108",
+    "b": "v2-clarify-au-coding-04",
+    "text_a": "Can you write an essay?",
+    "text_b": "Can you write me a scraper?",
+    "char5": 0.3333333333333333,
+    "exact": false
+   },
+   {
+    "a": "v2-direct-wc-r16798",
+    "b": "v2-direct-au-16",
+    "text_a": "What is the difference between Salsa and Merengue?",
+    "text_b": "What's the difference between baking soda and baking powder?",
+    "char5": 0.3333333333333333,
+    "exact": false
+   },
+   {
+    "a": "v2-direct-au-15",
+    "b": "v2-direct-au-18",
+    "text_a": "What is a Roth IRA?",
+    "text_b": "What is a tort?",
+    "char5": 0.3333333333333333,
+    "exact": false
+   },
+   {
+    "a": "v2-direct-wc-r16798",
+    "b": "v2-direct-wc-r19782",
+    "text_a": "What is the difference between Salsa and Merengue?",
+    "text_b": "what is the difference with cv and resume?",
+    "char5": 0.3225806451612903,
+    "exact": false
+   },
+   {
+    "a": "v2-direct-wc-r15114",
+    "b": "v2-direct-au-18",
+    "text_a": "what is a file hash",
+    "text_b": "What is a tort?",
+    "char5": 0.3157894736842105,
+    "exact": false
+   },
+   {
+    "a": "v2-clarify-wc-r39530",
+    "b": "v2-clarify-wc-r50108",
+    "text_a": "can you write a birthday greeting?",
+    "text_b": "Can you write an essay?",
+    "char5": 0.3055555555555556,
+    "exact": false
+   },
+   {
+    "a": "v2-clarify-wc-r35474",
+    "b": "v2-clarify-wc-r58987",
+    "text_a": "can you write me an apology?",
+    "text_b": "can you write me a conclusion to an essay?",
+    "char5": 0.30434782608695654,
+    "exact": false
+   }
+  ],
+  "variant_problems": [],
+  "pair_case_problems": [],
+  "pair_files": [
+   "runs/main/pairs-both-pub.jsonl",
+   "runs/main/pairs-both-pub.train.jsonl",
+   "runs/main/pairs-both-s1.jsonl",
+   "runs/main/pairs-both-s1.train.jsonl",
+   "runs/main/pairs-both-s2.jsonl",
+   "runs/main/pairs-both-s2.train.jsonl",
+   "runs/main/pairs-both.jsonl",
+   "runs/main/pairs-both.train.jsonl",
+   "runs/main/pairs-final.jsonl",
+   "runs/main/pairs-final.train.jsonl",
+   "runs/main/pairs-fork-lr3e-5.jsonl",
+   "runs/main/pairs-fork-lr3e-5.train.jsonl",
+   "runs/main/pairs-fork-s1.jsonl",
+   "runs/main/pairs-fork-s1.train.jsonl",
+   "runs/main/pairs-fork-s2.jsonl",
+   "runs/main/pairs-fork-s2.train.jsonl",
+   "runs/main/pairs-fork.jsonl",
+   "runs/main/pairs-fork.train.jsonl"
+  ],
+  "pair_prompts_decoded": 79,
+  "pair_substring_hits": []
+ },
+ "render": {
+  "rendered": 290,
+  "failures": {},
+  "prompt_tokens": {
+   "min": 41,
+   "median": 475,
+   "max": 4150
+  }
+ },
+ "failures": []
+}

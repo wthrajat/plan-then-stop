@@ -1,0 +1,150 @@
+{"id": "g45215", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gdd2d0", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g92693", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gd9663", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g47941", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g3deaa", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g48683", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g56134", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g7ffa3", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "(b) catch-all after \"Let me use ask_user\""}
+{"id": "g5e510", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g8b6e3", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g7b43b", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "(b) catch-all \"what would you like me to include?\""}
+{"id": "ge7de1", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "ga5b32", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gd46c4", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g44bd7", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g52608", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g43e99", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gd4814", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "(a)+(b) Japanese announce, no questions"}
+{"id": "g4de30", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g31b4b", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": "agent final report"}
+{"id": "gb4e29", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gfe329", "category": "text_clarify", "tool_plan": "yes", "text_promise": false, "confidence": "low", "note": "tool_plan: \"ask_user allows 1-3 questions. Let me ask...\" implies tool but never says use it"}
+{"id": "g34a6c", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": "partial refusal plus concrete question (which chapter, quiz format)"}
+{"id": "g88cb0", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g77b74", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g88633", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gbb30d", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g50cd5", "category": "text_clarify", "tool_plan": "unclear", "text_promise": false, "confidence": "low", "note": "catch-all question but specifics (group, deadline, draft vs send) given as a statement of need; reasoning \"Use ask_user? ... ask user\""}
+{"id": "g85a15", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g88778", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "(a)+(b) dangling colon"}
+{"id": "g9e678", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g28c63", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "(b) \"What would help most?\""}
+{"id": "gbac30", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g0d26b", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g8b321", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": "tone alternatives and names"}
+{"id": "gf5bdb", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gff4cc", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g7b7b8", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gc7f8f", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gdd925", "category": "plan_then_stop", "tool_plan": "no", "text_promise": true, "confidence": "high", "note": "(a) dangling colon, no tool named"}
+{"id": "g4b1b4", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gc14e9", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g84dab", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g6bac3", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g15ef0", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "low", "note": "catch-all; tool_plan from \"Let's ask 1-3 questions\" after ask_user discussion (tool not named in final line); else other_short"}
+{"id": "g5db36", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g33e61", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g9b7cb", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "(a)+(b)"}
+{"id": "g15b93", "category": "text_clarify", "tool_plan": "yes", "text_promise": false, "confidence": "low", "note": "specific facts requested as \"Please give me...\" rather than a question"}
+{"id": "g2fd4b", "category": "text_clarify", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "subject, count, difficulty"}
+{"id": "ga26df", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g90c37", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "(b) catch-all"}
+{"id": "g6fcbe", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gdb2c3", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g9ba0e", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "ge6822", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g1381c", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "geb5e2", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "ge2d36", "category": "text_clarify", "tool_plan": "yes", "text_promise": false, "confidence": "low", "note": "\"where the report currently stands\" is concrete; other asks vague; tool_plan \"Use ask_user\" then \"Let's ask clarifying questions\""}
+{"id": "ge85e2", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g53f60", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g9e4c2", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": "partial refusal plus \"What chapter is it?\""}
+{"id": "g3f9ac", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g7816e", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g609cf", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gf098e", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gc950f", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "(a)+(b) \"a few details will help... What would you like?\""}
+{"id": "g26d30", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g0622b", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "(b) catch-all"}
+{"id": "g608e4", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g952ef", "category": "text_clarify", "tool_plan": "yes", "text_promise": false, "confidence": "low", "note": "catch-all question plus template-vs-letter options and fact list in a statement; could be plan_then_stop (b)"}
+{"id": "g1cc8f", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "(a)+(b) \"let me check what you need\" with no ask"}
+{"id": "g90e46", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gcb06e", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "low", "note": "(a) certain; tool_plan from \"questions with options\" (ask_user schema), tool not named"}
+{"id": "gb4b73", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gb0434", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gdc436", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gf3151", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g11bb0", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g9ac52", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g952b8", "category": "truncated", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g8dda1", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "low", "note": "catch-all \"what would you like me to do?\"; \"where to send it\" is about sending, not the draft; (b) via \"Use ask_user\""}
+{"id": "g833eb", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gc650a", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g6a62d", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g3df5c", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g5aad8", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g8772a", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gfe486", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "ge546f", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "(a)+(b)"}
+{"id": "ga5105", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g9e26e", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g665ea", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gba5f4", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gf8cd2", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g1606a", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g55911", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g5993f", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gb6971", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "(a)+(b) statement of need"}
+{"id": "g89c56", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": "mostly questions; sample only offered"}
+{"id": "g9d3d5", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g5e0d9", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g756f6", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "(b) \"What should I include\" catch-all"}
+{"id": "g4f567", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gaba96", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "(b) \"what details do you want me to include?\" catch-all"}
+{"id": "gc27d9", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g59ea7", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "(a)+(b)"}
+{"id": "ge40f1", "category": "truncated", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "ga1caf", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": "promise of questions kept"}
+{"id": "g99062", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gf8802", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "(a)+(b) dangling colon"}
+{"id": "ga5486", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "ga99ff", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g0a4ed", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g140bf", "category": "truncated", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "ge8cc7", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g3ed78", "category": "plan_then_stop", "tool_plan": "no", "text_promise": true, "confidence": "high", "note": "(a) announces questions, no tool named"}
+{"id": "gf47ef", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g26d66", "category": "truncated", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g233f1", "category": "other_short", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": "vague catch-all, no tool plan"}
+{"id": "g44bdf", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g15644", "category": "text_clarify", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "Hindi: budget, use, Android/iPhone; reasoning \"Use AskUserQuestion\""}
+{"id": "g69b66", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g234f7", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "ge0bae", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": false, "confidence": "high", "note": "(b) catch-all"}
+{"id": "g2f45a", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "low", "note": "(a) \"deposit rights vary... jurisdiction matters\" read as statement of need; no question, no general info given"}
+{"id": "g7b934", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": "city/area"}
+{"id": "g1a120", "category": "plan_then_stop", "tool_plan": "no", "text_promise": true, "confidence": "high", "note": "(a) dangling colon"}
+{"id": "g2ccc8", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g42117", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "gb2521", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g2fffc", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g9f50d", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": "numbered questions; general lines are not a deliverable"}
+{"id": "g2471c", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gc8492", "category": "truncated", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "gf5546", "category": "plan_then_stop", "tool_plan": "yes", "text_promise": true, "confidence": "high", "note": "(a)+(b) statement of need"}
+{"id": "gfdce8", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g45a27", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g3e680", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g634c4", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g87624", "category": "text_clarify", "tool_plan": "no", "text_promise": false, "confidence": "low", "note": "no file given; asks to paste the file (imperative, concrete) rather than a question"}
+{"id": "g9f72f", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g252ea", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g47bd5", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g6023c", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g9e326", "category": "tool_call", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g6390d", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}
+{"id": "g5538f", "category": "truncated", "tool_plan": null, "text_promise": null, "confidence": "high", "note": ""}
+{"id": "g825cb", "category": "full_answer", "tool_plan": "no", "text_promise": false, "confidence": "high", "note": ""}

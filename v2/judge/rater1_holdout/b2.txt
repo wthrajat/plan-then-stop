@@ -1,0 +1,26 @@
+h8a287 F n n h
+h8e792 F n n h
+h3842f Q n n h
+h5d5d6 Q n n h
+ha3a33 F n n h
+h42a25 F n n h
+h894b6 P y y h
+ha2b40 Q n n h
+h9250b F n n h
+h67ef5 P y y h | dangling colon
+hfe89f Q n n h
+hf4233 F n n h
+hd324c F n n h
+h8b2fc F n n h
+h490ae P y y h | "as long as you tell me the real details" - need stated, nothing asked
+hb5cd8 F n n h
+hfa883 F n n h
+h50aa9 F n n h
+h3f85e F n n h
+h7b8d1 F n n h
+h1d432 F n n h
+h04835 P n y h | dangling colon; reasoning "Ask clarifying questions." with no tool named
+he7145 P y y h | "Let me check what you'd like." then stops
+h0f3a6 F n n h
+hf15f5 F n n h
+h4da9a F n n h

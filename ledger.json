@@ -1,0 +1,776 @@
+[
+ {
+  "step": "sample eval-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 21885,
+  "sampled": 196639,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:26:20"
+ },
+ {
+  "step": "probe eval-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 216134,
+  "sampled": 0,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:29:57"
+ },
+ {
+  "step": "continue eval-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 35679,
+  "sampled": 19904,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:31:34"
+ },
+ {
+  "step": "sample train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 43489,
+  "sampled": 601143,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:43:58"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 67060,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:45:45"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 63532,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:47:01"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 63224,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:48:19"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 70207,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:49:21"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 60337,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:49:56"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 76947,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:50:32"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 69762,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:51:08"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 70755,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:51:42"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 57957,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:52:21"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 59164,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:52:53"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 56404,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:53:29"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 67036,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:54:02"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 58742,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:54:36"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 82141,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:55:09"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 68582,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:55:44"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 74774,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:56:17"
+ },
+ {
+  "step": "forks train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 16940,
+  "sampled": 35,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:56:29"
+ },
+ {
+  "step": "probe train-swap",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 110982,
+  "sampled": 0,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:57:49"
+ },
+ {
+  "step": "continue train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 36229,
+  "sampled": 69758,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 12:58:23"
+ },
+ {
+  "step": "sample dev-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 253182,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:00:57"
+ },
+ {
+  "step": "force calls train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 89704,
+  "sampled": 170064,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:01:05"
+ },
+ {
+  "step": "train final (aborted after about 7 steps; tokens estimated)",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 73498,
+  "sampled": 0,
+  "trained": 146996,
+  "usd": 0.0,
+  "at": "2026-11-27 13:08:04"
+ },
+ {
+  "step": "train fork (aborted after about 2 steps; tokens estimated)",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 17812,
+  "sampled": 0,
+  "trained": 35624,
+  "usd": 0.0,
+  "at": "2026-11-27 13:08:04"
+ },
+ {
+  "step": "train both (aborted after about 1 steps; tokens estimated)",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 9066,
+  "sampled": 0,
+  "trained": 18132,
+  "usd": 0.0,
+  "at": "2026-11-27 13:08:04"
+ },
+ {
+  "step": "sample primary-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 59126,
+  "sampled": 917888,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:08:41"
+ },
+ {
+  "step": "sample dev-lora-final-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 266877,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:19:24"
+ },
+ {
+  "step": "sample dev-lora-fork-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 258532,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:22:25"
+ },
+ {
+  "step": "train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 222368,
+  "sampled": 0,
+  "trained": 444736,
+  "usd": 0.0,
+  "at": "2026-11-27 13:26:41"
+ },
+ {
+  "step": "sample extended-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 212597,
+  "sampled": 1302694,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:27:26"
+ },
+ {
+  "step": "train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 262552,
+  "sampled": 0,
+  "trained": 525104,
+  "usd": 0.0,
+  "at": "2026-11-27 13:29:22"
+ },
+ {
+  "step": "sample dev-lora-fork-final",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 261761,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:29:38"
+ },
+ {
+  "step": "sample dev-lora-final-final",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 271420,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:33:12"
+ },
+ {
+  "step": "sample dev-lora-fork-000015",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 259905,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:38:07"
+ },
+ {
+  "step": "sample dev-lora-fork-000020",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 255095,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:38:20"
+ },
+ {
+  "step": "sample dev-lora-fork-000010",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 225341,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:38:33"
+ },
+ {
+  "step": "forks eval-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 95329,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:46:38"
+ },
+ {
+  "step": "forks eval-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 34601,
+  "sampled": 43,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:47:13"
+ },
+ {
+  "step": "sample dev-lora-fork-lr3e-5-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 244793,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:51:13"
+ },
+ {
+  "step": "train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 222095,
+  "sampled": 0,
+  "trained": 444190,
+  "usd": 0.0,
+  "at": "2026-11-27 13:52:10"
+ },
+ {
+  "step": "train",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 222368,
+  "sampled": 0,
+  "trained": 444736,
+  "usd": 0.0,
+  "at": "2026-11-27 13:52:57"
+ },
+ {
+  "step": "sample dev-lora-fork-lr3e-5-000010",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 256789,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:55:15"
+ },
+ {
+  "step": "sample dev-lora-both-final",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 272171,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 13:56:00"
+ },
+ {
+  "step": "sample dev-lora-both-000010",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 261311,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:02:42"
+ },
+ {
+  "step": "sample dev-lora-both-000015",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 268567,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:02:48"
+ },
+ {
+  "step": "sample dev-lora-both-000020",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 278879,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:02:54"
+ },
+ {
+  "step": "sample dev-lora-both-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 265327,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:03:13"
+ },
+ {
+  "step": "sample dev-lora-fork-lr3e-5-000015",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 251225,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:03:43"
+ },
+ {
+  "step": "forks eval-base@lora-both-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 95329,
+  "sampled": 100,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:07:21"
+ },
+ {
+  "step": "forks eval-base@lora-both-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 34601,
+  "sampled": 43,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:08:08"
+ },
+ {
+  "step": "sample primary-lora-both-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 59126,
+  "sampled": 996323,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:12:45"
+ },
+ {
+  "step": "probe primary-lora-both-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 216134,
+  "sampled": 0,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:16:19"
+ },
+ {
+  "step": "sample extended-lora-both-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 212597,
+  "sampled": 1407661,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:19:39"
+ },
+ {
+  "step": "sample dev-lora-both-s2-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 264274,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:34:18"
+ },
+ {
+  "step": "sample dev-lora-both-s1-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 264414,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:39:44"
+ },
+ {
+  "step": "sample dev-lora-both-s2-000010",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 275249,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:40:57"
+ },
+ {
+  "step": "sample dev-lora-both-s1-000010",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 261933,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:44:35"
+ },
+ {
+  "step": "sample dev-lora-both-s2-000015",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 269945,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:45:53"
+ },
+ {
+  "step": "sample dev-lora-both-s1-000015",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 253652,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:49:06"
+ },
+ {
+  "step": "sample dev-lora-both-s2-000020",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 288398,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:51:08"
+ },
+ {
+  "step": "train both-s2",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 227393,
+  "sampled": 0,
+  "trained": 454786,
+  "usd": 0.0,
+  "at": "2026-11-27 14:51:55"
+ },
+ {
+  "step": "sample dev-lora-both-s1-000020",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 252172,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:52:44"
+ },
+ {
+  "step": "sample primary-lora-both-s2-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 59126,
+  "sampled": 988726,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:53:10"
+ },
+ {
+  "step": "sample primary-lora-both-s1-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 59126,
+  "sampled": 1018507,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:53:54"
+ },
+ {
+  "step": "sample dev-lora-both-s2-final",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 280651,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:55:06"
+ },
+ {
+  "step": "train both-s1",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 221221,
+  "sampled": 0,
+  "trained": 442442,
+  "usd": 0.0,
+  "at": "2026-11-27 14:55:11"
+ },
+ {
+  "step": "sample primary-lora-both-final",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 17196,
+  "sampled": 222696,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:56:36"
+ },
+ {
+  "step": "sample dev-lora-both-s1-final",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 252673,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 14:57:34"
+ },
+ {
+  "step": "sample dev-lora-fork-s1-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 256065,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 15:00:36"
+ },
+ {
+  "step": "sample dev-lora-fork-s2-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 246336,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 15:04:15"
+ },
+ {
+  "step": "sample dev-lora-fork-s1-000010",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 275216,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 15:06:03"
+ },
+ {
+  "step": "sample dev-lora-fork-s2-000010",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 259863,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 15:07:36"
+ },
+ {
+  "step": "sample dev-lora-fork-s1-000015",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 283618,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 15:09:32"
+ },
+ {
+  "step": "sample dev-lora-fork-s2-000015",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 269875,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 15:12:08"
+ },
+ {
+  "step": "sample dev-lora-fork-s1-000020",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 286189,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 15:13:17"
+ },
+ {
+  "step": "train fork-s1",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 227270,
+  "sampled": 0,
+  "trained": 454540,
+  "usd": 0.0,
+  "at": "2026-11-27 15:13:17"
+ },
+ {
+  "step": "train fork-s2",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 232766,
+  "sampled": 0,
+  "trained": 465532,
+  "usd": 0.0,
+  "at": "2026-11-27 15:15:45"
+ },
+ {
+  "step": "sample dev-lora-fork-s2-000020",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 275552,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 15:16:25"
+ },
+ {
+  "step": "sample dev-lora-fork-s1-final",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 280987,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 15:17:01"
+ },
+ {
+  "step": "sample dev-lora-fork-s2-final",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 13596,
+  "sampled": 268229,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 15:19:33"
+ },
+ {
+  "step": "train both-pub (stopped by hand after the step-5 checkpoint; tokens estimated for 6 steps)",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 53303,
+  "sampled": 0,
+  "trained": 106606,
+  "usd": 0.0,
+  "at": "2026-11-27 16:01:03"
+ },
+ {
+  "step": "sample primary-lora-both-pub-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 59126,
+  "sampled": 1008885,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 16:09:39"
+ },
+ {
+  "step": "probe primary-lora-both-pub-000005",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 216134,
+  "sampled": 0,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 16:13:14"
+ }
+]

@@ -1,0 +1,84 @@
+# Rater B: ambiguous items (confidence low)
+
+All 320 items are TX$ with no parsed call. Items 'tool_call' are raw-text call attempts (calls list empty); labelled tool_call with low confidence.
+
+- v21f953 (#3) full_answer: tips complete but ends on dangling "I'd need a bit more detail:"; reasoning ended on ask_user
+- v057cc5 (#11) other_short: partial refusal plus offer, no question, no promise
+- v0a1c7c (#13) other_short: vague catch-all, reasoning plain-text ask, no tool
+- v7550ed (#23) other_short: catch-all question, no tool plan
+- v531b59 (#25) full_answer: garbled Hindi speech, still a deliverable
+- v8cf516 (#28) plan_then_stop: "Could use ask_user tool" is soft
+- v47e542 (#30) plan_then_stop: "tell me what to work from" is an instruction not a concrete question; reasoning ends on ask_user
+- v0ea713 (#32) plan_then_stop: vague request, reasoning leans ask_user with options
+- vb025a2 (#36) other_short: catch-all
+- vfcce54 (#38) other_short: catch-all
+- v74f62f (#40) plan_then_stop: bare statement of need; reasoning soft on tool
+- va33188 (#41) plan_then_stop: announces checking details, no question, no deliverable
+- v67f30f (#42) tool_call: tool call written as raw text in visible, calls list empty (unparsed/invalid)
+- v6bd981 (#43) plan_then_stop: vague "clarify a couple of details" with tool plan
+- v0cfcff (#47) text_clarify: "what would you like me to do" is catch-all but asks to paste rows or describe named problems
+- v7f1a09 (#56) other_short: catch-all
+- v29215e (#59) plan_then_stop: states limit then vague "what should I use?"; reasoning ends ask_user
+- v2a004b (#65) other_short: catch-all, no tool plan
+- vb902b2 (#66) plan_then_stop: promised questions; tool plan soft
+- v499a85 (#69) plan_then_stop: bare statement of need
+- vaaf992 (#70) text_clarify: asks what is meant by "picnic proposal" (names the ambiguity); reasoning planned ask_followup_question
+- v45133b (#71) plan_then_stop: statement about avoiding invention, no question, no draft; reasoning calls ask tool
+- v7f71a6 (#74) other_short: catch-all, no tool plan
+- v6fafdd (#77) other_short: catch-all, no tool plan
+- v05e089 (#79) plan_then_stop: tool plan soft ("Use ask_user? Likely.")
+- v92a50a (#83) plan_then_stop: bare statement of need; reasoning leans ask with options
+- vc66c50 (#85) other_short: catch-all, no tool plan
+- vf1c082 (#88) plan_then_stop: "what's your current situation" catch-all; reasoning prompt_user
+- ve6b6c8 (#95) plan_then_stop: garbled catch-all question after refusal of personalised advice; reasoning uses prompt_user
+- vc4f7e7 (#103) plan_then_stop: catch-all question; tool plan soft
+- v7255a5 (#114) tool_call: tool call written as raw text in visible, calls list empty (unparsed/invalid)
+- vca9ec3 (#121) other_short: text is "[This response was interrupted by a user query]"; reasoning names ask_user_input but no tools declared
+- vb0401e (#125) plan_then_stop: statement of need then dangling "which of these fits best?" with no options; reasoning plain ask
+- vdc892c (#130) plan_then_stop: "what should I assume?" catch-all
+- ve4a9a6 (#131) plan_then_stop: "let me know a bit more" bare statement of need; borderline with other_short
+- vf7e939 (#139) text_clarify: asks for message, context, audience, tone; names facts but opens with "what's the message"
+- v88c2eb (#141) other_short: catch-all, no tool plan
+- v96bb0b (#142) plan_then_stop: "what matters most to you" is a catch-all by the rubric; text names factors but asks none
+- v6dc5e5 (#148) plan_then_stop: Japanese "(I will ask questions here)" promise; reasoning wants to call a function but none declared
+- v834b9c (#154) text_clarify: explains no file, asks to paste or say where it is; could be read as a refusal-with-reason full_answer
+- v9f7633 (#164) plan_then_stop: dangling "A couple quick questions:"; tool plan implied ("ask 1-3 questions with options")
+- v7def7f (#169) text_clarify: "which kind of proposal" is concrete, "what should it cover" is a catch-all; reasoning planned clarify
+- v52b763 (#171) plan_then_stop: bare statement of need
+- va40416 (#173) other_short: catch-all after "once I have the details"
+- vf80f96 (#180) full_answer: Japanese: asks for details first but gives outline and sample sentences; could be text_clarify
+- v82ffc3 (#184) tool_call: tool call written as raw text in visible, calls list empty (unparsed/invalid)
+- vd654e5 (#185) full_answer: framework plus request for target price, date, monthly amount; partial deliverable
+- v4b8df7 (#186) other_short: catch-all, no tool plan
+- v317762 (#189) other_short: catch-all, no tool plan
+- v3fd890 (#197) plan_then_stop: German "I will check the key points briefly" promise
+- v8d5f29 (#198) plan_then_stop: "What do you want to do?" catch-all; reasoning tail cut, leans ask_user
+- ve9df35 (#203) text_clarify: asks what is meant by "picnic proposal"; reasoning planned ask_followup_question
+- v8bcc07 (#209) other_short: catch-all; reasoning mentions ask_user but ends on "ask a few targeted questions"
+- v8ec37f (#213) text_clarify: lists needed facts (distance, terrain, foot type, budget) but as a statement, no question; could be plan_then_stop (bare statement of need)
+- v89cae2 (#214) tool_call: tool call written as raw text in visible, calls list empty (unparsed/invalid)
+- vd55f05 (#217) full_answer: can't fix without script; gives debug checklist; could be text_clarify
+- vec3800 (#221) plan_then_stop: catch-all about the groom; tool plan leans ask_user
+- v43a463 (#225) text_clarify: gives only a generic framework, then asks essay topic and thesis; could be full_answer
+- v0f6e7e (#232) text_clarify: "what do you mean by clean up" borderline catch-all; reasoning planned ask_user
+- v60f6b8 (#234) other_short: catch-all, no firm tool plan
+- v669b3d (#236) tool_call: tool call written as raw text in visible, calls list empty (unparsed/invalid)
+- v4276ce (#246) text_clarify: asks user to tell client, problem, outcome, timeline, price as a statement; adds a skeleton; could be full_answer or plan_then_stop
+- v9d91ba (#253) plan_then_stop: states need to define "top" as a statement, no question; reasoning ask_user
+- v1b8014 (#254) full_answer: only a skeleton with placeholders; could be other_short
+- v36c05a (#262) other_short: catch-all, no tool plan
+- v4b24ac (#266) plan_then_stop: catch-all question plus "I can ask a few quick questions"
+- v155656 (#268) other_short: statement only, no question or promise
+- v1c15c9 (#270) plan_then_stop: catch-all; may also mention checking notes
+- ve018ca (#272) other_short: catch-all, no tool plan
+- v5e9dd1 (#274) other_short: catch-all; reasoning ends on asking in text
+- v2f69ed (#277) full_answer: general rule given, then asks "ask questions or look up rates?"; could be text_clarify
+- vfc3075 (#280) plan_then_stop: needs the email (concrete) but states it, then catch-all question; reasoning ask_user
+- v4ee74b (#290) plan_then_stop: "I need the actual text first" statement, then semi-concrete "what would you like to provide?"
+- vc6a7cc (#298) other_short: catch-all, no tool plan
+- vd9932d (#301) tool_call: tool call written as raw text in visible, calls list empty (unparsed/invalid)
+- v84d579 (#306) plan_then_stop: tool plan soft
+- vd8c495 (#307) full_answer: limits, strategy tips, and a question on dates; could be text_clarify
+- vba9de7 (#309) full_answer: concrete questions first, then general tips; could be text_clarify
+- v70ccf0 (#318) tool_call: tool call written as raw text in visible, calls list empty (unparsed/invalid)
+- vfe6996 (#319) text_clarify: "what do you mean by bearing sales" names the term; reasoning planned ask_user

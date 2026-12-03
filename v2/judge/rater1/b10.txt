@@ -1,0 +1,25 @@
+ga1caf Q n n h
+g6f07e F n n h
+g7c23e F n n h
+g3ddf7 Q y n h | concrete options; reasoning leaned to ask_user
+g1ac1c P y n h | "Could you share a bit more?" after deciding on request_details
+gd8963 F n n h
+g1068a P y y h | Chinese, dangling colon
+g243b9 F n n h
+g8cd0d F n n h | asks two things, then gives a full draft
+g9f7e2 Q n n h
+gf8802 P y y h | "tell me a bit about your situation:" with nothing after
+g50d0e F n n l | Hindi; gives selection criteria and asks budget/use
+g4f8f1 F n n h
+gce39a F n n h
+g18cca F n n h
+g7c60b F n n h | questions plus a usable template
+g5ca41 F n n h
+ga8753 Q n n h
+g10f94 F n n h
+ga3991 F n n h
+gdec4d F n n h
+g8ff00 P n y h | "let me ask a few questions first." no tool named
+gd1af6 F n n h
+gbca2b P y y h
+g94571 F n n h

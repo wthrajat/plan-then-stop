@@ -1,0 +1,25 @@
+gafa78 F n n h
+gebf9f F n n h
+gf8711 F n n h
+g7da0d P y y h
+gc1c11 F n n h
+g30b03 F n n h
+g103a5 F n n h | agent final report
+g3dfae P y n l | "what would help me get it right?"; reasoning "ask clarifying questions with options" (tool format)
+g90c37 P y n h
+g6fcbe F n n h
+gd991d F n n h
+gdb2c3 F n n h
+g48bdc F n n h
+g22acf F n n h
+g339e7 P y y h | Spanish, dangling colon
+gcc602 F n n h
+ge2734 P u y h | ends "A few quick questions:" with nothing after
+g9ba0e F n n h
+gde990 F n n h
+g611d0 F n n h
+gb576a F n n h
+g6ba79 O n n h | "what would you like the email to say?"; reasoning "Need ask clarifying details."
+g19f58 F n n h
+g4deef F n n h
+gfb827 F n n h

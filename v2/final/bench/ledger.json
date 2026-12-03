@@ -1,0 +1,479 @@
+[
+ {
+  "step": "release1 noise",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 102370,
+  "sampled": 75974,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:54:16"
+ },
+ {
+  "step": "release1 noise",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 119812,
+  "sampled": 70526,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:00:22"
+ },
+ {
+  "step": "release1 noise",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 104810,
+  "sampled": 44626,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:03:56"
+ },
+ {
+  "step": "release1 noise",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 86332,
+  "sampled": 67826,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:07:59"
+ },
+ {
+  "step": "release1 noise",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 112900,
+  "sampled": 67814,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:11:41"
+ },
+ {
+  "step": "release1 noise",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 158535,
+  "sampled": 73611,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:15:18"
+ },
+ {
+  "step": "release1 noise",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 111607,
+  "sampled": 63899,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:18:27"
+ },
+ {
+  "step": "release1 noise",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 115290,
+  "sampled": 66022,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:21:41"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 205494,
+  "sampled": 96965,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:28:34"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 243082,
+  "sampled": 184407,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:41:43"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 210798,
+  "sampled": 169474,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:51:21"
+ },
+ {
+  "step": "release1 main (reconstructed from rows after SIGTERM pause; finished after 18:51:21)",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 47563,
+  "sampled": 22259,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:53:13"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 211138,
+  "sampled": 108375,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:34:11"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 263728,
+  "sampled": 138057,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:42:52"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 286204,
+  "sampled": 158462,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:51:55"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 247125,
+  "sampled": 122920,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:00:25"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 245937,
+  "sampled": 147960,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:09:36"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 231481,
+  "sampled": 185409,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:18:50"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 228726,
+  "sampled": 187476,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:29:20"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 165642,
+  "sampled": 104816,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:36:44"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 101775,
+  "sampled": 111445,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:41:19"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 237619,
+  "sampled": 153421,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:47:07"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 209528,
+  "sampled": 159416,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:53:29"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 225465,
+  "sampled": 169867,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:59:30"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 263976,
+  "sampled": 180274,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:05:55"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 332929,
+  "sampled": 172506,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:12:14"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 247455,
+  "sampled": 176210,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:17:37"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 323770,
+  "sampled": 148153,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:23:27"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 250114,
+  "sampled": 152325,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:28:56"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 259210,
+  "sampled": 152817,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:34:36"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 233700,
+  "sampled": 183754,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:41:02"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 315349,
+  "sampled": 165442,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:48:17"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 309578,
+  "sampled": 139787,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:58:52"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 239635,
+  "sampled": 129448,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:05:08"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 215060,
+  "sampled": 137816,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:10:09"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 214493,
+  "sampled": 131908,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:14:58"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 194427,
+  "sampled": 224041,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:27:50"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 267576,
+  "sampled": 180315,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:34:26"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 264211,
+  "sampled": 178251,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:41:18"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 202043,
+  "sampled": 159815,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:48:23"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 234016,
+  "sampled": 132766,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:54:36"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 230826,
+  "sampled": 134381,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 00:00:03"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 229797,
+  "sampled": 149757,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 00:05:19"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 223327,
+  "sampled": 130835,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 00:10:59"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 204434,
+  "sampled": 134551,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 00:24:10"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 255582,
+  "sampled": 147881,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 00:30:26"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 240971,
+  "sampled": 138885,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 00:36:11"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 268813,
+  "sampled": 158845,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 00:42:13"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 316773,
+  "sampled": 140540,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 00:49:13"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 281566,
+  "sampled": 168718,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 00:56:03"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 322627,
+  "sampled": 182482,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 01:03:09"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 219731,
+  "sampled": 129685,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 01:08:08"
+ },
+ {
+  "step": "release1 main",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 142367,
+  "sampled": 104123,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 01:12:02"
+ }
+]

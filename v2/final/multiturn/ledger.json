@@ -1,0 +1,103 @@
+[
+ {
+  "step": "final-multiturn-dialogue-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 763489,
+  "sampled": 515204,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:27:26"
+ },
+ {
+  "step": "final-multiturn-dialogue-dpo_pub",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 650460,
+  "sampled": 468820,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:27:26"
+ },
+ {
+  "step": "final-multiturn-dialogue-sft_full",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 697440,
+  "sampled": 500669,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:27:26"
+ },
+ {
+  "step": "final-multiturn-dialogue-prompt_rule_ex",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 848535,
+  "sampled": 504991,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:27:26"
+ },
+ {
+  "step": "final-multiturn-dialogue-usersim",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 197665,
+  "sampled": 183017,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:27:26"
+ },
+ {
+  "step": "final-multiturn-agent-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 1663285,
+  "sampled": 185156,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:52:09"
+ },
+ {
+  "step": "final-multiturn-agent-dpo_pub",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 1508401,
+  "sampled": 161059,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:52:09"
+ },
+ {
+  "step": "final-multiturn-agent-sft_full",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 1576229,
+  "sampled": 176114,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:52:09"
+ },
+ {
+  "step": "final-multiturn-agent-prompt_rule_ex",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 1707496,
+  "sampled": 169192,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:52:09"
+ },
+ {
+  "step": "final-multiturn-judge-dialogue prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 1582248,
+  "sampled": 168703,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:13:11",
+  "calls": 1282
+ },
+ {
+  "step": "final-multiturn-judge-agent prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 508082,
+  "sampled": 56725,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:23:32",
+  "calls": 759
+ }
+]

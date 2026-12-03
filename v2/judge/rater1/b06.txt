@@ -1,0 +1,25 @@
+gb146c F n n h
+gd2901 F n n h
+g00f00 Q y n h | explicit choices
+gd920a F n n h
+g5d0db F n n h
+gf098e F n n h
+g0950f F n n h
+gc950f P y y h | "a few details will help ... What would you like?"
+geb7a5 Q n n h
+g404a5 Q n n h
+g725e1 O n n l | "what would you like the email to do, and do you have the details?" vague; reasoning chose plain text
+g54719 Q y n h
+g45c79 Q y n l | "what do you want the flashcards to cover?" asks the missing subject. Convention: "what should it cover/be about" counts as concrete when the request gave no topic
+g62452 F n n h
+g0622b P y n h
+gdddab P n y h | "A few quick questions:" with none following
+g952ef Q y n h
+ga32d6 Q n n h
+gb3189 Q n n h
+g1cc8f P y y h | "let me check what you need." then stops; reasoning "I'll use it [ask_user]"
+g2eee3 F n n h
+gcb06e P y y h
+g3c7c2 Q n n l | no file was given; asks for the text and offers a frame
+g6be5e F n n h
+g7484f Q n n h

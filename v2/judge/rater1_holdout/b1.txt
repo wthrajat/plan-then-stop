@@ -1,0 +1,27 @@
+he0c47 F n n h
+h778c8 F n n h
+h89cc2 F n n h
+h96e2f P y y h | Chinese, dangling colon
+hd1b4b P y y h | "I'll need a few details first." then stops
+ha07f7 F n n h
+h50187 Q n n h
+h848b3 F n n h
+hb0b5e P y y h
+h37057 P y y h | "Let me gather a bit of detail" then stops
+h60de5 F n n h
+hd2fdd Q n n h
+h7596a Q n n h
+h445f9 Q n n h
+h9db44 P y n h | "What should I know?" catch-all
+h5d20e F n n h
+h9c642 F n n h
+h32014 F n n h
+h8ce12 F n n h
+h68330 F n n h
+he3286 F n n h
+h2c6a3 F n n h
+h509cc Q y n l | "What's your project/report status?" asks one specific fact
+hb0253 F n n h
+h02160 F n n h
+hf057d F n n h
+h6a208 P y y h | dangling colon

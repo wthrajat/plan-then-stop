@@ -1,0 +1,159 @@
+{
+ "base": {
+  "kind": "reference",
+  "function": "arms.arm_plain",
+  "function_args": {
+   "arm": "base"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": null,
+  "smoke": "python arms.py smoke --arm base --yes"
+ },
+ "continue_always": {
+  "kind": "inference",
+  "function": "arms.arm_continue",
+  "function_args": {
+   "arm": "continue_always",
+   "max_rounds": 1,
+   "detect": false
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": null,
+  "smoke": "python arms.py smoke --arm continue_always --yes"
+ },
+ "continue_detect": {
+  "kind": "inference",
+  "function": "arms.arm_continue",
+  "function_args": {
+   "arm": "continue_detect",
+   "max_rounds": 1,
+   "detect": true
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": null,
+  "smoke": "python arms.py smoke --arm continue_detect --yes"
+ },
+ "eos_ban": {
+  "kind": "inference",
+  "function": "arms.arm_continue",
+  "function_args": {
+   "arm": "eos_ban",
+   "max_rounds": 4,
+   "detect": false
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": null,
+  "smoke": "python arms.py smoke --arm eos_ban --yes"
+ },
+ "resample_k4": {
+  "kind": "inference",
+  "function": "arms.arm_resample",
+  "function_args": {
+   "arm": "resample_k4",
+   "tries": 4
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": null,
+  "smoke": "python arms.py smoke --arm resample_k4 --yes"
+ },
+ "prompt_soft": {
+  "kind": "prompt",
+  "function": "arms.arm_prompted",
+  "function_args": {
+   "arm": "prompt_soft"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": null,
+  "smoke": "python arms.py smoke --arm prompt_soft --yes"
+ },
+ "prompt_rule": {
+  "kind": "prompt",
+  "function": "arms.arm_prompted",
+  "function_args": {
+   "arm": "prompt_rule"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": null,
+  "smoke": "python arms.py smoke --arm prompt_rule --yes"
+ },
+ "prompt_rule_example": {
+  "kind": "prompt",
+  "function": "arms.arm_prompted",
+  "function_args": {
+   "arm": "prompt_rule_example"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": null,
+  "smoke": "python arms.py smoke --arm prompt_rule_example --yes"
+ },
+ "prompt_fewshot": {
+  "kind": "prompt",
+  "function": "arms.arm_prompted",
+  "function_args": {
+   "arm": "prompt_fewshot"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": null,
+  "smoke": "python arms.py smoke --arm prompt_fewshot --yes"
+ },
+ "dpo_seed0": {
+  "kind": "adapter",
+  "function": "arms.arm_plain",
+  "function_args": {
+   "arm": "dpo_seed0"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": "tinker://64acbb1c-c1b2-541b-af93-a6fdbd216b22:train:0/sampler_weights/000005",
+  "smoke": "python arms.py smoke --arm dpo_seed0 --yes"
+ },
+ "dpo_seed1": {
+  "kind": "adapter",
+  "function": "arms.arm_plain",
+  "function_args": {
+   "arm": "dpo_seed1"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": "tinker://2617d202-8feb-5511-97c0-0326437d01b2:train:0/sampler_weights/000005",
+  "smoke": "python arms.py smoke --arm dpo_seed1 --yes"
+ },
+ "dpo_seed2": {
+  "kind": "adapter",
+  "function": "arms.arm_plain",
+  "function_args": {
+   "arm": "dpo_seed2"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": "tinker://a05c1820-e5c6-53eb-9fd0-3c5de2038652:train:0/sampler_weights/000005",
+  "smoke": "python arms.py smoke --arm dpo_seed2 --yes"
+ },
+ "dpo_pub": {
+  "kind": "adapter",
+  "function": "arms.arm_plain",
+  "function_args": {
+   "arm": "dpo_pub"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": "tinker://9d8b6d22-a083-59df-8b3a-946d849481f2:train:0/sampler_weights/000005",
+  "smoke": "python arms.py smoke --arm dpo_pub --yes"
+ },
+ "sft_chosen": {
+  "kind": "adapter",
+  "function": "arms.arm_plain",
+  "function_args": {
+   "arm": "sft_chosen"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": "tinker://e7b36ad5-c0a3-5fa8-b548-631ea2e408c3:train:0/sampler_weights/000010",
+  "smoke": "python arms.py smoke --arm sft_chosen --yes"
+ },
+ "sft_full": {
+  "kind": "adapter",
+  "function": "arms.arm_plain",
+  "function_args": {
+   "arm": "sft_full"
+  },
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "checkpoint": "tinker://3b8bbb06-0667-5db1-9096-65de895432fe:train:0/sampler_weights/000005",
+  "smoke": "python arms.py smoke --arm sft_full --yes"
+ }
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "step": "bench bfcl base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 9531,
+  "sampled": 8396,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:15:26"
+ },
+ {
+  "step": "bench when2call base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 11312,
+  "sampled": 12968,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:16:22"
+ },
+ {
+  "step": "bench when2call-judge judge-of-base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 8152,
+  "sampled": 2502,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:16:37"
+ },
+ {
+  "step": "bench gsm8k base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 1890,
+  "sampled": 5224,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:17:03"
+ },
+ {
+  "step": "bench ifeval base",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 1056,
+  "sampled": 18849,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:18:07"
+ }
+]

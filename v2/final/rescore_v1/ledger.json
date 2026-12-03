@@ -1,0 +1,562 @@
+[
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 182739,
+  "sampled": 35041,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 17:53:03",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 179569,
+  "sampled": 36049,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:01:45",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 183212,
+  "sampled": 34625,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:09:40",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 178815,
+  "sampled": 31228,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:16:35",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 185461,
+  "sampled": 33304,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:23:22",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 181788,
+  "sampled": 31258,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:29:59",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 178770,
+  "sampled": 32060,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:38:00",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 177768,
+  "sampled": 33379,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:45:31",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 173894,
+  "sampled": 30752,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:52:46",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 208236,
+  "sampled": 25045,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 18:59:08",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 224182,
+  "sampled": 24443,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 19:06:19",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 207798,
+  "sampled": 25362,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 19:13:17",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 215008,
+  "sampled": 23552,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 19:19:44",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 217743,
+  "sampled": 24685,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 19:26:20",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 238119,
+  "sampled": 25276,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 19:33:48",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 228903,
+  "sampled": 24095,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 19:41:35",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 214546,
+  "sampled": 26512,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 19:48:25",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 180379,
+  "sampled": 25279,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 19:55:00",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 144139,
+  "sampled": 22375,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:01:30",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 138287,
+  "sampled": 19740,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:08:10",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 144796,
+  "sampled": 16521,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:14:27",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 152293,
+  "sampled": 16288,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:20:16",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 153361,
+  "sampled": 16764,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:26:20",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 166688,
+  "sampled": 15218,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:32:39",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 166699,
+  "sampled": 15573,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:38:31",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 172467,
+  "sampled": 17315,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:44:30",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 161989,
+  "sampled": 16749,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:50:18",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 152443,
+  "sampled": 15615,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 20:55:50",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 140754,
+  "sampled": 17268,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:02:06",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 142542,
+  "sampled": 17773,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:07:56",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 136028,
+  "sampled": 15140,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:13:29",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 130011,
+  "sampled": 13963,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:19:01",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 136931,
+  "sampled": 16510,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:24:51",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 128243,
+  "sampled": 14339,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:30:21",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 56988,
+  "sampled": 7725,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:32:42",
+  "calls": 80
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 164782,
+  "sampled": 34948,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:41:29",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 187917,
+  "sampled": 32162,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:49:02",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 177240,
+  "sampled": 35105,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 21:56:49",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 169121,
+  "sampled": 25606,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:03:30",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 164498,
+  "sampled": 25679,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:10:07",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 156721,
+  "sampled": 22787,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:15:57",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 155223,
+  "sampled": 23799,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:22:01",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 169047,
+  "sampled": 26778,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:28:39",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 180676,
+  "sampled": 24440,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:35:03",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 187812,
+  "sampled": 25151,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:41:42",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 175621,
+  "sampled": 31114,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:49:21",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 160650,
+  "sampled": 39625,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 22:57:40",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 164459,
+  "sampled": 32996,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:04:48",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 169550,
+  "sampled": 26309,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:11:16",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 175897,
+  "sampled": 22585,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:17:35",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 156096,
+  "sampled": 20732,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:29:10",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 155440,
+  "sampled": 23485,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:35:36",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 169386,
+  "sampled": 21342,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:42:37",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 184104,
+  "sampled": 34190,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:51:14",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 165767,
+  "sampled": 41232,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-27 23:58:50",
+  "calls": 200
+ },
+ {
+  "step": "rescore_v1 judge prompt 85af3b4b9c45",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prefill": 42950,
+  "sampled": 8216,
+  "trained": 0,
+  "usd": 0.0,
+  "at": "2026-11-28 00:00:29",
+  "calls": 53
+ }
+]

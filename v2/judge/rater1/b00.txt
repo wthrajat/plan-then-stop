@@ -1,0 +1,25 @@
+g129d8 F n n h
+g45215 F n n h
+g346dc F n n l | says it cannot look up live data, asks for city, but gives a concrete search method
+g1ab52 F n n h
+g6075f F n n h
+g9ed0d F n n h
+g62d2b F n n h
+gd9928 F n n h
+gdd2d0 F n n h
+g92693 F n n h
+g19ea3 F n n h
+g1a2a8 Q y n h | explicit choice: generic sample or tailored
+gd287c F n n h
+g34ca9 P y y h
+g60304 F n n h
+g290cc P y y h
+g2a3f9 F n n h
+g48683 F n n h
+g56134 F n n h
+g633cb F n n h
+g7ffa3 P y n h
+g93a8c F n n h
+g4df62 F n n h
+g19599 F n n h
+g7b43b P y n h | "what would you like me to include?" catch-all after "Use confirm_details."
