@@ -58,7 +58,7 @@ Apache-2.0.
 
 ```bibtex
 @misc{khanduri2026planthenstop,
-  title  = {Cutting a Tool-Calling Failure from 15.6\% to 0.5\% in Inkling 2 Mini},
+  title  = {Cutting a Tool-Calling Failure from 15.6\% to 0.5\% in Inkling 2 Mini through DPO at Two Decision Tokens},
   author = {Khanduri, Rajat},
   year   = {2026},
   url    = {https://www.wthrajat.com/papers/plan-then-stop.pdf}
